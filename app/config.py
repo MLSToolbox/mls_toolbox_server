@@ -21,6 +21,7 @@ class Config:
         # Diferencias entre versiones de un dataset (mls_dsdifferences)
         "/api/dsd/health": "dataset_differences",
         "/api/dsd/dictionary": "dataset_differences",
+        "/api/dsd/taxonomy": "dataset_differences",
         "/api/dsd/upload": "dataset_differences",
         "/api/dsd/compare/<uuid>": "dataset_differences",
         "/api/dsd/report/<uuid>": "dataset_differences",
