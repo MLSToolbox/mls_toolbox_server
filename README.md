@@ -17,7 +17,7 @@ Gateway HTTP del MLS Toolbox. Recibe peticiones del cliente y las reenvía a:
   - `/api/get_available_editor`
   - `/api/upload`
   - `/api/analyze/<uuid>`
-  - `/api/dsd/health`, `/api/dsd/dictionary`, `/api/dsd/upload`, `/api/dsd/compare/<uuid>`, `/api/dsd/report/<uuid>`
+  - `/api/dsd/health`, `/api/dsd/dictionary`, `/api/dsd/taxonomy`, `/api/dsd/upload`, `/api/dsd/compare/<uuid>`, `/api/dsd/report/<uuid>`
 
 ## Configuración
 
