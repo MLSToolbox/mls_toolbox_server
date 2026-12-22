@@ -3,6 +3,7 @@
 Gateway HTTP del MLS Toolbox. Recibe peticiones del cliente y las reenvía a:
 - `mls_code_generator`
 - `mls_toolbox_code_assessment`
+- `mls_toolbox_dsdifferences` (diferencias entre versiones de un dataset)
 
 ## Endpoints
 
@@ -16,6 +17,7 @@ Gateway HTTP del MLS Toolbox. Recibe peticiones del cliente y las reenvía a:
   - `/api/get_available_editor`
   - `/api/upload`
   - `/api/analyze/<uuid>`
+  - `/api/dsd/health`, `/api/dsd/dictionary`, `/api/dsd/taxonomy`, `/api/dsd/upload`, `/api/dsd/compare/<uuid>`, `/api/dsd/report/<uuid>`
 
 ## Configuración
 
@@ -25,6 +27,7 @@ Variables principales:
 - `DEBUG` (default: `False`)
 - `CODE_GENERATOR_URL`
 - `CODE_ASSESSMENT_URL`
+- `DSDIFFERENCES_URL`
 
 Archivos de ejemplo:
 - `.env.local.example`
