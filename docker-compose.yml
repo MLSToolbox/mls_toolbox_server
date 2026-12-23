@@ -16,7 +16,7 @@ services:
       - DEBUG=${DEBUG:-False}
       - CODE_GENERATOR_URL=${CODE_GENERATOR_URL:-http://mls_code_generator:5050}
       - CODE_ASSESSMENT_URL=${CODE_ASSESSMENT_URL:-http://mls_toolbox_code_assessment:5060}
-      - DSDIFFERENCES_URL=${DSDIFFERENCES_URL:-http://mls_toolbox_dsdifferences:5070}
+      - DSDIFFERENCES_URL=${DSDIFFERENCES_URL:-http://mls_dvd_taxonomy:5070}
       - EXECUTION_MODE=prod
       - ENVIRONMENT=${ENVIRONMENT:-local}
     networks:

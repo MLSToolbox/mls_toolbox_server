@@ -3,7 +3,7 @@
 Gateway HTTP del MLS Toolbox. Recibe peticiones del cliente y las reenvía a:
 - `mls_code_generator`
 - `mls_toolbox_code_assessment`
-- `mls_toolbox_dsdifferences` (diferencias entre versiones de un dataset)
+- `mls_dvd_taxonomy` (diferencias entre versiones de un dataset)
 
 ## Endpoints
 
