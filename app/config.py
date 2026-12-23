@@ -6,7 +6,7 @@ class Config:
     SERVICES = {
         "code_generator": os.getenv('CODE_GENERATOR_URL', 'http://mls_code_generator:5050'),
         "code_assessment": os.getenv('CODE_ASSESSMENT_URL', 'http://mls_toolbox_code_assessment:5060'),
-        "dataset_differences": os.getenv('DSDIFFERENCES_URL', 'http://mls_toolbox_dsdifferences:5070'),
+        "dataset_differences": os.getenv('DSDIFFERENCES_URL', 'http://mls_dvd_taxonomy:5070'),
     }
     
     ROUTES = {
@@ -18,7 +18,7 @@ class Config:
         "/api/get_available_editor": "code_generator",
         "/api/upload": "code_assessment",
         "/api/analyze/<uuid>": "code_assessment",
-        # Diferencias entre versiones de un dataset (mls_dsdifferences)
+        # Diferencias entre versiones de un dataset (mls_dvd_taxonomy)
         "/api/dsd/health": "dataset_differences",
         "/api/dsd/dictionary": "dataset_differences",
         "/api/dsd/taxonomy": "dataset_differences",
